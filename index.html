@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pelea Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pelea Pokémon</h1>
+    <div id="selection">
+        <h2>Selecciona dos Pokémon</h2>
+        <input type="text" id="pokemon1" placeholder="Nombre del Pokémon 1" list="pokemonList">
+        <input type="text" id="pokemon2" placeholder="Nombre del Pokémon 2" list="pokemonList">
+        <datalist id="pokemonList"></datalist>
+        <button id="startBattle">Iniciar Batalla</button>
+    </div>
+    <div id="battle" style="display: none;">
+        <div id="pokemonDisplay">
+            <div class="pokemon">
+                <img id="img1" src="" alt="">
+                <p id="name1"></p>
+                <p id="hp1">HP: 100%</p>
+            </div>
+            <div class="vs">VS</div>
+            <div class="pokemon">
+                <img id="img2" src="" alt="">
+                <p id="name2"></p>
+                <p id="hp2">HP: 100%</p>
+            </div>
+        </div>
+        <div id="log"></div>
+        <div id="winner" style="display: none;">
+            <h2>¡Ganador!</h2>
+            <img id="winnerImg" src="" alt="Ganador">
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
